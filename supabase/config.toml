@@ -1,0 +1,7 @@
+project_id = "cljqfhnkcwolbyvqlxnc"
+
+[functions.generate-quiz]
+verify_jwt = false
+
+[functions.parse-pdf]
+verify_jwt = false
